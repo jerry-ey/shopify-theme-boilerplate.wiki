@@ -8,3 +8,4 @@
 
 - https://shopify.dev/docs/storefronts/themes/os20
 - https://www.youtube.com/watch?v=DO9JUW-6WN8
+- https://www.youtube.com/@CodewithChristheFreelancer

@@ -18,6 +18,8 @@
 
 3. Replace the Liquid template with a JSON template
 ![CleanShot 2024-12-17 at 08 01 14@2x](https://github.com/user-attachments/assets/f16ea785-ab6b-473a-a26f-cc2be2a0d444)
+
+4. Add in references to the sections into your new JSON template
 ![CleanShot 2024-12-17 at 08 01 59@2x](https://github.com/user-attachments/assets/ca8f5fc0-4d6a-4a7e-9d4b-efac2a786b59)
 
 

@@ -1,3 +1,4 @@
 - https://eylearning.udemy.com/course/shopify-theme-development-tailwindcss/
+- https://www.shopifyacademy.com/path/shopify-development-fundamentals
 - https://shopify.dev/docs
 - https://www.youtube.com/watch?v=1dznKWXkL3E&list=PLsr48ksn9_9Bzii-fRXRTVAo3OPYTtMAU&index=1

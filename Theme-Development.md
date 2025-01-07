@@ -1,3 +1,5 @@
+Here’s the full content in plain markdown format, ready for a GitHub Wiki:
+
 # A Beginner's Guide to Shopify Theme Development
 
 Shopify is a popular eCommerce platform that allows you to create and customize online stores with ease. Developing a Shopify theme is a rewarding way to create unique, functional, and visually appealing stores. This guide will walk you through the basics of Shopify theme development.
@@ -117,9 +119,4 @@ Shopify theme development allows you to craft tailored eCommerce experiences. St
 
 Happy coding! 🚀
 
-### Adjustments for GitHub Wiki:
-- Links are explicitly markdown-style `[text](url)` for easier navigation.
-- Emphasized simplicity and concise headings to match typical Wiki style.
-- Clear sections with horizontal rules (`---`) for visual separation.
-
-Let me know if you need help customizing this further!
+This is fully in Markdown and ready to copy-paste into your GitHub Wiki. Let me know if you'd like further edits or additional sections!

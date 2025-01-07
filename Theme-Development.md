@@ -1,11 +1,4 @@
-Here’s a markdown template for a blog post on Shopify theme development:
-
----
-title: "A Beginner's Guide to Shopify Theme Development"
-date: 2025-01-07
-author: "Yen-Sheng"
-tags: ["Shopify", "Theme Development", "eCommerce"]
----
+If you’re putting this in a GitHub Wiki, you’ll want to tailor the markdown for compatibility with GitHub’s rendering. Here’s a modified version of the blog specifically for a GitHub Wiki:
 
 # A Beginner's Guide to Shopify Theme Development
 
@@ -25,20 +18,20 @@ A **Shopify theme** is a collection of files that control the appearance and fun
 
 Before diving in, ensure you have the following:
 - **Basic HTML, CSS, and JavaScript knowledge**
-- A **Shopify Partner account** (free to sign up at [Shopify Partners](https://partners.shopify.com))
+- A **Shopify Partner account** ([Sign up here](https://partners.shopify.com))
 - Familiarity with **Liquid**, Shopify's templating language
 
 ---
 
 ### Setting Up Your Development Environment
 
-1. **Install the Shopify CLI**
-   The Shopify CLI (Command Line Interface) is a tool to help you build and manage themes efficiently. Install it by following the instructions [here](https://shopify.dev/docs/cli).
+1. **Install the Shopify CLI**  
+   The Shopify CLI (Command Line Interface) is a tool to help you build and manage themes efficiently. Install it by following the instructions in the [Shopify CLI Documentation](https://shopify.dev/docs/cli).
 
-2. **Create a Development Store**
+2. **Create a Development Store**  
    Log in to your Shopify Partner account and create a development store. This store is used for testing and building themes.
 
-3. **Clone a Starter Theme**
+3. **Clone a Starter Theme**  
    Shopify's free theme, **Dawn**, is an excellent starting point. Clone it using the following command:
    ```bash
    shopify theme init my-theme --clone-url https://github.com/Shopify/dawn
@@ -64,7 +57,7 @@ Shopify themes are organized into several folders. Here’s an overview:
 
 Building Your First Custom Feature
 
-1. Create a Custom Section
+Create a Custom Section
 
 Sections are reusable building blocks. Let’s create a Hero Banner:
 	1.	Navigate to the sections/ folder and create a file named hero-banner.liquid.
@@ -97,17 +90,14 @@ Sections are reusable building blocks. Let’s create a Hero Banner:
 }
 
 
-
-2. Add the Section to a Page
-
-Edit the index.json file in the templates/ folder to include your new section:
+	4.	Add the section to a page by editing the index.json file in the templates/ folder:
 
 {
-   "sections": {
-       "hero-banner": {
-           "type": "hero-banner"
-       }
-   }
+    "sections": {
+        "hero-banner": {
+            "type": "hero-banner"
+        }
+    }
 }
 
 Tips and Best Practices
@@ -118,7 +108,7 @@ Make your theme responsive by testing it on desktops, tablets, and phones.
 	3.	Optimize for Performance
 Minimize CSS and JavaScript, and optimize images for faster load times.
 
-Resources to Learn More
+Resources
 	•	[Shopify Theme Development Documentation](https://shopify.dev/themes)
 	•	[Liquid Documentation](https://shopify.dev/docs/api/liquid)
 	•	[Shopify Theme Kit](https://shopify.dev/docs/tools/theme-kit)
@@ -129,4 +119,9 @@ Shopify theme development allows you to craft tailored eCommerce experiences. St
 
 Happy coding! 🚀
 
-This template covers essential topics, introduces Liquid, and walks through creating a custom feature. Let me know if you'd like to expand any sections!
+### Adjustments for GitHub Wiki:
+- Links are explicitly markdown-style `[text](url)` for easier navigation.
+- Emphasized simplicity and concise headings to match typical Wiki style.
+- Clear sections with horizontal rules (`---`) for visual separation.
+
+Let me know if you need help customizing this further!

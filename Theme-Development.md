@@ -1,5 +1,3 @@
-Here’s the full content in plain markdown format, ready for a GitHub Wiki:
-
 # A Beginner's Guide to Shopify Theme Development
 
 Shopify is a popular eCommerce platform that allows you to create and customize online stores with ease. Developing a Shopify theme is a rewarding way to create unique, functional, and visually appealing stores. This guide will walk you through the basics of Shopify theme development.
@@ -118,5 +116,3 @@ Conclusion
 Shopify theme development allows you to craft tailored eCommerce experiences. Start by understanding the theme structure, building sections, and leveraging Liquid. With practice, you’ll be creating stunning and functional themes in no time!
 
 Happy coding! 🚀
-
-This is fully in Markdown and ready to copy-paste into your GitHub Wiki. Let me know if you'd like further edits or additional sections!

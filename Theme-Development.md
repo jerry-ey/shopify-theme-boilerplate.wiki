@@ -33,86 +33,103 @@ Before diving in, ensure you have the following:
    Shopify's free theme, **Dawn**, is an excellent starting point. Clone it using the following command:
    ```bash
    shopify theme init my-theme --clone-url https://github.com/Shopify/dawn
+   ```
+   Replace `my-theme` with your desired theme name.
 
-Replace my-theme with your desired theme name.
-	4.	Start a Local Development Server
-Navigate to your theme directory and run:
+4. **Start a Local Development Server**  
+   Navigate to your theme directory and run:
+   ```bash
+   shopify theme dev
+   ```
+   This launches a development server with live preview capabilities.
 
-shopify theme dev
+---
 
-This launches a development server with live preview capabilities.
+## Understanding the Theme Structure
 
-Understanding the Theme Structure
+Shopify themes are organized into several folders. Here's an overview:
 
-Shopify themes are organized into several folders. Here’s an overview:
-	•	layout/: Contains the main layout files, such as theme.liquid
-	•	templates/: Defines the structure of pages (e.g., index.liquid, product.liquid)
-	•	sections/: Modular components that can be reused (e.g., headers, footers)
-	•	snippets/: Small reusable code blocks
-	•	assets/: Holds stylesheets, JavaScript files, and images
-	•	config/: Includes theme settings (settings_schema.json)
-	•	locales/: Files for language translations
+- `layout/`: Contains the main layout files, such as `theme.liquid`
+- `templates/`: Defines the structure of pages (e.g., `index.liquid`, `product.liquid`)
+- `sections/`: Modular components that can be reused (e.g., headers, footers)
+- `snippets/`: Small reusable code blocks
+- `assets/`: Holds stylesheets, JavaScript files, and images
+- `config/`: Includes theme settings (`settings_schema.json`)
+- `locales/`: Files for language translations
 
-Building Your First Custom Feature
+---
 
-Create a Custom Section
+## Building Your First Custom Feature
 
-Sections are reusable building blocks. Let’s create a Hero Banner:
-	1.	Navigate to the sections/ folder and create a file named hero-banner.liquid.
-	2.	Add the following code:
+### Create a Custom Section
 
-<section class="hero-banner">
-    <div class="container">
-        <h1>{{ section.settings.heading }}</h1>
-        <p>{{ section.settings.subheading }}</p>
-    </div>
-</section>
+Sections are reusable building blocks. Let’s create a **Hero Banner**:
 
+1. Navigate to the `sections/` folder and create a file named `hero-banner.liquid`.
+2. Add the following code:
+   ```liquid
+   <section class="hero-banner">
+       <div class="container">
+           <h1>{{ section.settings.heading }}</h1>
+           <p>{{ section.settings.subheading }}</p>
+       </div>
+   </section>
+   ```
+3. Define settings in `settings_schema.json` to allow customization in the Shopify admin:
+   ```json
+   {
+       "name": "Hero Banner",
+       "settings": [
+           {
+               "type": "text",
+               "id": "heading",
+               "label": "Heading"
+           },
+           {
+               "type": "textarea",
+               "id": "subheading",
+               "label": "Subheading"
+           }
+       ]
+   }
+   ```
 
-	3.	Define settings in settings_schema.json to allow customization in the Shopify admin:
+4. Add the section to a page by editing the `index.json` file in the `templates/` folder:
+   ```json
+   {
+       "sections": {
+           "hero-banner": {
+               "type": "hero-banner"
+           }
+       ]
+   }
+   ```
 
-{
-    "name": "Hero Banner",
-    "settings": [
-        {
-            "type": "text",
-            "id": "heading",
-            "label": "Heading"
-        },
-        {
-            "type": "textarea",
-            "id": "subheading",
-            "label": "Subheading"
-        }
-    ]
-}
+---
 
+## Tips and Best Practices
 
-	4.	Add the section to a page by editing the index.json file in the templates/ folder:
+1. **Follow Shopify's Design Guidelines**  
+   Ensure your theme is user-friendly and adheres to Shopify's [UX guidelines](https://shopify.dev/themes/design).
 
-{
-    "sections": {
-        "hero-banner": {
-            "type": "hero-banner"
-        }
-    }
-}
+2. **Test on Multiple Devices**  
+   Make your theme responsive by testing it on desktops, tablets, and phones.
 
-Tips and Best Practices
-	1.	Follow Shopify’s Design Guidelines
-Ensure your theme is user-friendly and adheres to Shopify’s [UX guidelines](https://shopify.dev/themes/design).
-	2.	Test on Multiple Devices
-Make your theme responsive by testing it on desktops, tablets, and phones.
-	3.	Optimize for Performance
-Minimize CSS and JavaScript, and optimize images for faster load times.
+3. **Optimize for Performance**  
+   Minimize CSS and JavaScript, and optimize images for faster load times.
 
-Resources
-	•	[Shopify Theme Development Documentation](https://shopify.dev/themes)
-	•	[Liquid Documentation](https://shopify.dev/docs/api/liquid)
-	•	[Shopify Theme Kit](https://shopify.dev/docs/tools/theme-kit)
+---
 
-Conclusion
+## Resources
 
-Shopify theme development allows you to craft tailored eCommerce experiences. Start by understanding the theme structure, building sections, and leveraging Liquid. With practice, you’ll be creating stunning and functional themes in no time!
+- [Shopify Theme Development Documentation](https://shopify.dev/themes)
+- [Liquid Documentation](https://shopify.dev/docs/api/liquid)
+- [Shopify Theme Kit](https://shopify.dev/docs/tools/theme-kit)
+
+---
+
+## Conclusion
+
+Shopify theme development allows you to craft tailored eCommerce experiences. Start by understanding the theme structure, building sections, and leveraging Liquid. With practice, you'll be creating stunning and functional themes in no time!
 
 Happy coding! 🚀

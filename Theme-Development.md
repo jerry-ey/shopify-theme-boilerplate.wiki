@@ -1,5 +1,3 @@
-If you’re putting this in a GitHub Wiki, you’ll want to tailor the markdown for compatibility with GitHub’s rendering. Here’s a modified version of the blog specifically for a GitHub Wiki:
-
 # A Beginner's Guide to Shopify Theme Development
 
 Shopify is a popular eCommerce platform that allows you to create and customize online stores with ease. Developing a Shopify theme is a rewarding way to create unique, functional, and visually appealing stores. This guide will walk you through the basics of Shopify theme development.

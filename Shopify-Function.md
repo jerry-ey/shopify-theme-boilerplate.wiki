@@ -193,6 +193,7 @@ Shopify Functions allow developers to write custom logic that integrates directl
 - [Shopify Function Documentation](https://shopify.dev/docs/apps/functions)
 - [Rust Programming Language](https://www.rust-lang.org/)
 - [GraphQL Official Site](https://graphql.org/)
+- [Youtube Video](https://www.youtube.com/watch?v=-T82eX2iLiA)
 
 ---
 
